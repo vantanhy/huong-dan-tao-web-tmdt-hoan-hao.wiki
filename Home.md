@@ -1,7 +1,7 @@
 Bạn có đã **[thiet ke website ban hang](http://thietkewebshop.vn/thiet-ke-website-ban-hang-online-chuyen-nghiep)** trực tuyến và đang núm quảng bá thương hiệu của mình phê chuẩn các dụng cụ truyền thông tầng lớp, tôi dám chắc bạn phải có khá nhiều kiến thức về Internet. Trước hết, bạn dễ dàng nhận thức được, có tới hơn 30 triệu người sử dụng Internet tại Việt Nam. Tiếp theo, bạn hẳn có thể nhận định được có bao nhiêu lượt mua hàng trực tuyến được thực hiện trên Internet mỗi ngày.
 
->>> **[thiết kế web là gì](http://thietkewebshop.vn/blog/thiet-ke-web-la-gi-nghe-thietkeweb-can-nhung-gi/)**
->>> **[Lập trình web là gì](http://thietkewebshop.vn/blog/lap-trinh-web-la-gi-hoc-lap-trinh-web-co-kho-khong/)**
+Xem thêm: **[thiết kế web là gì](http://thietkewebshop.vn/blog/thiet-ke-web-la-gi-nghe-thietkeweb-can-nhung-gi/)**
+Xem thêm: **[Lập trình web là gì](http://thietkewebshop.vn/blog/lap-trinh-web-la-gi-hoc-lap-trinh-web-co-kho-khong/)**
 
 ![Làm thế nào để sở hữu một website thương mại điện tử hoàn hảo](http://thietkewebshop.vn/media/wysiwyg/Blog/9b.jpg)
 
