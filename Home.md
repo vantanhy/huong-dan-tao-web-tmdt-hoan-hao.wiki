@@ -1,7 +1,5 @@
 Bạn có đã **[thiet ke website ban hang](hhttp://thietkewebshop.vn/thiet-ke-website-ban-hang-online-chuyen-nghiep)** trực tuyến và đang núm quảng bá thương hiệu của mình phê chuẩn các dụng cụ truyền thông tầng lớp, tôi dám chắc bạn phải có khá nhiều kiến thức về Internet. Trước hết, bạn dễ dàng nhận thức được, có tới hơn 30 triệu người sử dụng Internet tại Việt Nam. Tiếp theo, bạn hẳn có thể nhận định được có bao nhiêu lượt mua hàng trực tuyến được thực hiện trên Internet mỗi ngày.
 
-Xem thêm: **[Thiết kế web là gì](http://thietkewebshop.vn/blog/thiet-ke-web-la-gi-nghe-thietkeweb-can-nhung-gi/)**?
-
 ![Làm thế nào để sở hữu một website thương mại điện tử hoàn hảo](http://thietkewebshop.vn/media/wysiwyg/Blog/9b.jpg)
 
 Trong trường hợp bạn không hoàn toàn kiên cố về những con số, 5 triệu USD là số tiền mà thương mại điện tử Việt Nam kiếm được mỗi tháng. Thật khó tin đúng không? Điều quan yếu ở đây, nếu bạn đang sử dụng Internet để thúc đẩy một doanh nghiệp hay thương hiệu, một website đẹp, thu hút người tiêu dùng thực thụ là một điều đáng quan tâm. Vị, **[web tron goi](http://thietkewebshop.vn/bang-bao-gia-thiet-ke-website-tron-goi-gia-re)** là yếu tố tạo nên ấn tượng trước tiên đối với khách hàng tiềm năng của bạn. Và nói về ấn tượng trước hết, nó thực thụ rất quan trọng đấy.
